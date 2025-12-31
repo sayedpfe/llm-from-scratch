@@ -1,0 +1,81 @@
+# __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# TensorBoard
+runs/
+logs/
+tensorboard/
+
+# Datasets
+datasets/raw/
+datasets/processed/
+*.csv
+*.tsv
+*.txt
+*.json
+!requirements.txt
+!README*.txt
+
+# Models
+trained_models/*.pth
+trained_models/*.pt
+trained_models/*.bin
+checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WandB
+wandb/
+
+# Large files
+*.tar.gz
+*.zip
+*.h5
+*.hdf5
+
+# Compiled
+*.pyc
+*.pyo
+*.so

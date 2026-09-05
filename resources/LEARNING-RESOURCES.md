@@ -271,8 +271,9 @@ A comprehensive collection of resources to help you learn about Large Language M
 
 ### Newsletters
 1. **The Batch** by DeepLearning.AI
-2. **Import AI** by Jack Clark
-3. **Papers with Code Newsletter**
+2. **[AI Weekly](https://aiweekly.co/)** - Discover what AI experts are reading and sharing right now
+3. **Import AI** by Jack Clark
+4. **Papers with Code Newsletter**
 
 ### Twitter/X Accounts to Follow
 1. @karpathy (Andrej Karpathy)
